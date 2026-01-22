@@ -17,7 +17,7 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/AbhishekChahar/customer-trends-data-analysis-SQL-Python-PowerBI.git
+   git clone https://github.com/AbhishekChahar/customer-trends.git
    cd customer-trends-data-analysis-SQL-Python-PowerBI
    ```
 2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
